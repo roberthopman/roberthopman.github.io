@@ -2,6 +2,7 @@
 layout: default
 title: Tools
 hide_author: true
+hide_comments: true
 permalink: /tools/
 ---
 

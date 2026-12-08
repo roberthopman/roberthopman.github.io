@@ -306,9 +306,27 @@ edit_base = "https://github.com/roberthopman/roberthopman.github.io/edit/master/
 _status, comment_post_html = rendered("/diagnose-a-bug/")
 assert_equal(true, comment_post_html.include?(%(href="#{edit_base}_posts/2026-08-09-diagnose-a-bug.md")),
              "a post invites a comment through a pull request on its own file")
-_status, comment_page_html = rendered("/author/")
-assert_equal(true, comment_page_html.include?(%(href="#{edit_base}author.md")),
+_status, comment_page_html = rendered("/uses/")
+assert_equal(true, comment_page_html.include?(%(href="#{edit_base}uses.md")),
              "a page invites a comment through a pull request on its own file")
+_status, comment_author_html = rendered("/author/")
+assert_equal(true, comment_author_html.include?("Start here"), "the author page renders its own content")
+assert_equal(false, comment_author_html.include?(%(class="comment-invite")),
+             "the author page has no comment invitation")
+_status, comment_tools_html = rendered("/tools/")
+assert_equal(true, comment_tools_html.include?(%(data-pagefind-body)), "the tools page renders its own content")
+assert_equal(false, comment_tools_html.include?(%(class="comment-invite")),
+             "the tools page has no comment invitation")
+visible_comments_post = Post.new("_posts/2026-08-09-diagnose-a-bug.md")
+visible_comments_html = DocumentsController.render(:show, assigns: { document: visible_comments_post }, layout: false)
+assert_equal(true, visible_comments_html.include?(%(class="comment-invite")),
+             "a post rendered without hide_comments keeps its comment invitation")
+hidden_comments_post = Post.new("_posts/2026-08-09-diagnose-a-bug.md")
+hidden_comments_post.front_matter["hide_comments"] = true
+hidden_comments_html = DocumentsController.render(:show, assigns: { document: hidden_comments_post }, layout: false)
+assert_equal(true, hidden_comments_html.include?(%(itemprop="articleBody")), "a post with hide_comments renders its own content")
+assert_equal(false, hidden_comments_html.include?(%(class="comment-invite")),
+             "a post with hide_comments has no comment invitation")
 _status, comment_404_html = rendered("/404.html")
 assert_equal(false, comment_404_html.include?(edit_base), "the 404 page has no comment invitation")
 assert_equal(true, comment_post_html.include?("<h2>Comments <small>"), "a post without comments has a heading without a count")

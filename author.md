@@ -2,6 +2,7 @@
 layout: default
 title: Author
 hide_author: true
+hide_comments: true
 permalink: /author/
 ---
 

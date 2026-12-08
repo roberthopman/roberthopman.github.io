@@ -68,6 +68,7 @@ class Document
   def sidebar = front_matter["sidebar"]
   def hide_author? = front_matter["hide_author"] == true
   def hide_last_updated? = front_matter["hide_last_updated"] == true
+  def hide_comments? = front_matter["hide_comments"] == true
   def comments = Array(front_matter["comments"])
 
   def image
