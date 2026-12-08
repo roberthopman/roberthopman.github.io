@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 628" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mcp-login-from-dcr-to-cimd-before-title mcp-login-from-dcr-to-cimd-before-desc">
+      <title id="mcp-login-from-dcr-to-cimd-before-title">Before: mcp-remote registers a client (DCR)</title>
+      <desc id="mcp-login-from-dcr-to-cimd-before-desc">The local bridge registers a new client at Moneybird, gets a client ID and secret, logs the user in through the browser and calls the MCP server with the token.</desc>
+      <defs><style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap');</style>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4b5563"/></marker>
+        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0070f3"/></marker>
+      </defs>
+      <rect width="100%" height="100%" fill="#fafaf7"/>
+      <line x1="120" y1="80" x2="120" y2="548" stroke="#111111" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="360" y1="80" x2="360" y2="548" stroke="#111111" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="600" y1="80" x2="600" y2="548" stroke="#111111" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="840" y1="80" x2="840" y2="548" stroke="#111111" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="360" y1="128" x2="598" y2="128" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="422" y="112" width="116" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="122" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GET OAUTH METADATA</text>
+<line x1="600" y1="164" x2="362" y2="164" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="384" y="148" width="192" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="158" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">METADATA + REGISTRATION_ENDPOINT</text>
+<line x1="360" y1="200" x2="598" y2="200" stroke="#0070f3" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<rect x="400" y="184" width="160" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="194" fill="#0070f3" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">POST REGISTRATION_ENDPOINT</text>
+<line x1="600" y1="236" x2="362" y2="236" stroke="#0070f3" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-accent)"/>
+<rect x="404" y="220" width="152" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="230" fill="#0070f3" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CLIENT_ID + CLIENT_SECRET</text>
+<line x1="360" y1="272" x2="122" y2="272" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="174" y="256" width="132" height="12" rx="2" fill="#fafaf7"/>
+<text x="240" y="266" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">OPEN /OAUTH/AUTHORIZE</text>
+<line x1="120" y1="308" x2="598" y2="308" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="432" y="292" width="96" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="302" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">LOGIN + APPROVE</text>
+<line x1="600" y1="344" x2="122" y2="344" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="442" y="328" width="76" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="338" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">302 ?CODE=…</text>
+<line x1="120" y1="380" x2="358" y2="380" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="166" y="364" width="148" height="12" rx="2" fill="#fafaf7"/>
+<text x="240" y="374" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">LOCALHOST CALLBACK ?CODE</text>
+<line x1="360" y1="416" x2="598" y2="416" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="400" y="400" width="160" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="410" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">POST /OAUTH/TOKEN + SECRET</text>
+<line x1="600" y1="452" x2="362" y2="452" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="412" y="436" width="136" height="12" rx="2" fill="#fafaf7"/>
+<text x="480" y="446" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ACCESS + REFRESH TOKEN</text>
+<line x1="360" y1="488" x2="838" y2="488" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="662" y="472" width="116" height="12" rx="2" fill="#fafaf7"/>
+<text x="720" y="482" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">POST /MCP · BEARER</text>
+<line x1="840" y1="524" x2="362" y2="524" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="666" y="508" width="108" height="12" rx="2" fill="#fafaf7"/>
+<text x="720" y="518" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">TOOLS/LIST RESULT</text>
+
+      <rect x="48" y="24" width="144" height="56" rx="6" fill="#fafaf7"/>
+<rect x="48" y="24" width="144" height="56" rx="6" fill="#4b5563" fill-opacity="0.10" stroke="#6b7280" stroke-width="1"/>
+<rect x="56" y="32" width="32" height="12" rx="2" fill="none" stroke="#6b7280" stroke-opacity="0.40" stroke-width="0.8"/>
+<text x="72" y="41" fill="#6b7280" font-size="7" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">USER</text>
+<text x="120" y="60" fill="#111111" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" text-anchor="middle">Browser</text>
+<text x="120" y="74" fill="#4b5563" font-size="9" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">your login</text>
+<rect x="288" y="24" width="144" height="56" rx="6" fill="#fafaf7"/>
+<rect x="288" y="24" width="144" height="56" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<rect x="296" y="32" width="40" height="12" rx="2" fill="none" stroke="#111111" stroke-opacity="0.30" stroke-width="0.8"/>
+<text x="316" y="41" fill="#4b5563" font-size="7" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">LOCAL</text>
+<text x="360" y="60" fill="#111111" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" text-anchor="middle">mcp-remote</text>
+<text x="360" y="74" fill="#4b5563" font-size="9" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">stores ~/.mcp-auth</text>
+<rect x="528" y="24" width="144" height="56" rx="6" fill="#fafaf7"/>
+<rect x="528" y="24" width="144" height="56" rx="6" fill="#111111" fill-opacity="0.03" stroke="#111111" stroke-opacity="0.30" stroke-width="1"/>
+<rect x="536" y="32" width="32" height="12" rx="2" fill="none" stroke="#111111" stroke-opacity="0.30" stroke-width="0.8"/>
+<text x="552" y="41" fill="#4b5563" font-size="7" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">AUTH</text>
+<text x="600" y="60" fill="#111111" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" text-anchor="middle">Moneybird OAuth</text>
+<text x="600" y="74" fill="#4b5563" font-size="9" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">moneybird.com/oauth</text>
+<rect x="768" y="24" width="144" height="56" rx="6" fill="#fafaf7"/>
+<rect x="768" y="24" width="144" height="56" rx="6" fill="#111111" fill-opacity="0.03" stroke="#111111" stroke-opacity="0.30" stroke-width="1"/>
+<rect x="776" y="32" width="28" height="12" rx="2" fill="none" stroke="#111111" stroke-opacity="0.30" stroke-width="0.8"/>
+<text x="790" y="41" fill="#4b5563" font-size="7" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.08em">MCP</text>
+<text x="840" y="60" fill="#111111" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" text-anchor="middle">Moneybird MCP</text>
+<text x="840" y="74" fill="#4b5563" font-size="9" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">moneybird.com/mcp</text>
+
+      <line x1="48" y1="572" x2="912" y2="572" stroke="#111111" stroke-opacity="0.10" stroke-width="0.8"/>
+<text x="48" y="588" fill="#4b5563" font-size="8" font-family="'Geist Mono', Menlo, Consolas, 'Liberation Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+<line x1="48" y1="608" x2="76" y2="608" stroke="#4b5563" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="84" y="612" fill="#4b5563" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif">Call</text>
+<line x1="208" y1="608" x2="236" y2="608" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<text x="244" y="612" fill="#4b5563" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif">Return</text>
+<line x1="368" y1="608" x2="396" y2="608" stroke="#0070f3" stroke-width="1.2" marker-end="url(#arrow-accent)"/>
+<text x="404" y="612" fill="#4b5563" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif">No longer offered</text>
+
+    </svg>
