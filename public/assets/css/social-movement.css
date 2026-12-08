@@ -18,6 +18,24 @@
 .sidebar {
   background-color: transparent;
   border-right: none;
+  color: #666;
+}
+
+/* Sidebar text stays greyer than the black body text, links included */
+.sidebar .sidebar-title,
+.sidebar .sidebar-text,
+.sidebar .sidebar-link,
+.sidebar .social-movement-label {
+  color: inherit;
+}
+
+.sidebar .sidebar-link:hover,
+.sidebar .sidebar-link.active {
+  color: #333;
+}
+
+.sidebar svg {
+  fill: #666 !important;
 }
 
 @media (min-width: 769px) {
@@ -108,7 +126,7 @@
   width: 100%;
   padding: 0.35rem;
   font-size: 0.8rem;
-  background: #000;
+  background: #666;
   color: #fff;
   border: none;
   border-radius: 3px;
